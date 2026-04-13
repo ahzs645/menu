@@ -1,0 +1,30 @@
+/* Global spinner animation */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Focus styles for inputs */
+input:focus {
+  border-color: var(--border-accent) !important;
+  box-shadow: 0 0 0 2px var(--blue-2);
+}
+
+/* Button hover effects */
+button:hover:not(:disabled) {
+  filter: brightness(0.97);
+}
+
+button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* Table hover */
+tbody tr:hover {
+  background: var(--bg-transparent-medium) !important;
+}
+
+/* Dropzone hover */
+div[style*="dashed"]:hover {
+  border-color: var(--blue-5) !important;
+  background: var(--bg-accent-primary) !important;
+}

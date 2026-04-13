@@ -1,0 +1,131 @@
+/* ============================================================
+   Twenty-Inspired Design Tokens
+   Matches Twenty CRM's visual language: Radix-based colors,
+   4px spacing grid, Inter font, subtle shadows
+   ============================================================ */
+
+:root {
+  /* --- Color: Gray Scale (Radix-inspired) --- */
+  --gray-1: #FFFFFF;
+  --gray-2: #FCFCFC;
+  --gray-3: #F9F9F9;
+  --gray-4: #F0F0F0;
+  --gray-5: #E8E8E8;
+  --gray-6: #D9D9D9;
+  --gray-7: #CECECE;
+  --gray-8: #BBBBBB;
+  --gray-9: #8D8D8D;
+  --gray-10: #6F6F6F;
+  --gray-11: #525252;
+  --gray-12: #333333;
+
+  /* --- Color: Accent (Indigo/Blue) --- */
+  --blue-1: #F0F4FF;
+  --blue-2: #E0EAFF;
+  --blue-3: #C7D7FE;
+  --blue-4: #A4BCFD;
+  --blue-5: #8098F9;
+  --blue-6: #6172F3;
+  --blue-7: #444CE7;
+  --blue-8: #3538CD;
+  --blue-9: #2D31A6;
+  --blue-10: #2D3282;
+
+  /* --- Color: Semantic --- */
+  --red-3: #FEE4E2;
+  --red-5: #F97066;
+  --red-9: #D92D20;
+  --green-3: #D1FADF;
+  --green-5: #6CE9A6;
+  --green-9: #039855;
+  --orange-3: #FEF0C7;
+  --orange-5: #FDB022;
+  --orange-9: #DC6803;
+  --yellow-3: #FEF9C3;
+  --yellow-9: #CA8A04;
+
+  /* --- Backgrounds --- */
+  --bg-primary: var(--gray-1);
+  --bg-secondary: var(--gray-2);
+  --bg-tertiary: var(--gray-3);
+  --bg-quaternary: var(--gray-4);
+  --bg-inverted: var(--gray-12);
+  --bg-transparent-light: rgba(0, 0, 0, 0.02);
+  --bg-transparent-medium: rgba(0, 0, 0, 0.04);
+  --bg-transparent-strong: rgba(0, 0, 0, 0.08);
+  --bg-accent-primary: var(--blue-1);
+  --bg-accent-secondary: var(--blue-2);
+  --bg-danger: var(--red-3);
+
+  /* --- Font Colors --- */
+  --font-primary: var(--gray-12);
+  --font-secondary: var(--gray-9);
+  --font-tertiary: var(--gray-7);
+  --font-inverted: var(--gray-1);
+  --font-accent: var(--blue-7);
+  --font-danger: var(--red-9);
+  --font-success: var(--green-9);
+  --font-warning: var(--orange-9);
+
+  /* --- Borders --- */
+  --border-strong: var(--gray-6);
+  --border-medium: var(--gray-5);
+  --border-light: var(--gray-4);
+  --border-accent: var(--blue-7);
+
+  /* --- Spacing (4px base) --- */
+  --spacing-0: 0px;
+  --spacing-0-5: 2px;
+  --spacing-1: 4px;
+  --spacing-1-5: 6px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+
+  /* --- Typography --- */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-size-xxs: 0.625rem;
+  --font-size-xs: 0.8125rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-xxl: 1.875rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --line-height-md: 1.2;
+  --line-height-lg: 1.5;
+
+  /* --- Border Radius --- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  /* --- Shadows --- */
+  --shadow-light: 0px 2px 4px rgba(0, 0, 0, 0.04), 0px 0px 4px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0px 4px 8px rgba(0, 0, 0, 0.06), 0px 0px 4px rgba(0, 0, 0, 0.08);
+  --shadow-strong: 2px 4px 16px rgba(0, 0, 0, 0.12), 0px 2px 4px rgba(0, 0, 0, 0.08);
+
+  /* --- Animation --- */
+  --duration-instant: 75ms;
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 1500ms;
+
+  /* --- Layout --- */
+  --sidebar-width: 220px;
+  --sidebar-collapsed-width: 52px;
+  --header-height: 48px;
+  --table-cell-height: 32px;
+  --mobile-breakpoint: 768px;
+}
